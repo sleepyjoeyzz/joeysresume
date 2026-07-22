@@ -1,0 +1,154 @@
+{
+  "designs": [
+    {
+      "id": "cover-jinsheng",
+      "src": "assets/images/portfolio/cover-jinsheng.png"
+    },
+    {
+      "id": "cover-jinan-1906",
+      "src": "assets/images/portfolio/cover-jinan-1906.png"
+    },
+    {
+      "id": "poster-jinan-centenary",
+      "src": "assets/images/portfolio/poster-jinan-centenary.png"
+    },
+    {
+      "id": "poster-werewolf",
+      "src": "assets/images/portfolio/poster-werewolf.png"
+    },
+    {
+      "id": "display-banner",
+      "src": "assets/images/portfolio/display-banner.png"
+    }
+  ],
+  "proposals": [
+    {
+      "slug": "jinsheng",
+      "title": "锦盛酱油品牌策划",
+      "pages": [
+        "assets/previews/jinsheng/page-001.jpg",
+        "assets/previews/jinsheng/page-002.jpg",
+        "assets/previews/jinsheng/page-003.jpg",
+        "assets/previews/jinsheng/page-004.jpg",
+        "assets/previews/jinsheng/page-005.jpg",
+        "assets/previews/jinsheng/page-006.jpg",
+        "assets/previews/jinsheng/page-007.jpg",
+        "assets/previews/jinsheng/page-008.jpg",
+        "assets/previews/jinsheng/page-009.jpg",
+        "assets/previews/jinsheng/page-010.jpg",
+        "assets/previews/jinsheng/page-011.jpg",
+        "assets/previews/jinsheng/page-012.jpg",
+        "assets/previews/jinsheng/page-013.jpg",
+        "assets/previews/jinsheng/page-014.jpg"
+      ],
+      "thumbnails": [
+        "assets/previews/jinsheng/thumb-001.jpg",
+        "assets/previews/jinsheng/thumb-002.jpg",
+        "assets/previews/jinsheng/thumb-003.jpg",
+        "assets/previews/jinsheng/thumb-004.jpg",
+        "assets/previews/jinsheng/thumb-005.jpg",
+        "assets/previews/jinsheng/thumb-006.jpg",
+        "assets/previews/jinsheng/thumb-007.jpg",
+        "assets/previews/jinsheng/thumb-008.jpg",
+        "assets/previews/jinsheng/thumb-009.jpg",
+        "assets/previews/jinsheng/thumb-010.jpg",
+        "assets/previews/jinsheng/thumb-011.jpg",
+        "assets/previews/jinsheng/thumb-012.jpg",
+        "assets/previews/jinsheng/thumb-013.jpg",
+        "assets/previews/jinsheng/thumb-014.jpg"
+      ]
+    },
+    {
+      "slug": "ar-history",
+      "title": "AR校史沉浸高校研学计划",
+      "pages": [
+        "assets/previews/ar-history/page-001.jpg",
+        "assets/previews/ar-history/page-002.jpg",
+        "assets/previews/ar-history/page-003.jpg",
+        "assets/previews/ar-history/page-004.jpg",
+        "assets/previews/ar-history/page-005.jpg",
+        "assets/previews/ar-history/page-006.jpg",
+        "assets/previews/ar-history/page-007.jpg",
+        "assets/previews/ar-history/page-008.jpg",
+        "assets/previews/ar-history/page-009.jpg",
+        "assets/previews/ar-history/page-010.jpg",
+        "assets/previews/ar-history/page-011.jpg",
+        "assets/previews/ar-history/page-012.jpg",
+        "assets/previews/ar-history/page-013.jpg",
+        "assets/previews/ar-history/page-014.jpg",
+        "assets/previews/ar-history/page-015.jpg",
+        "assets/previews/ar-history/page-016.jpg"
+      ],
+      "thumbnails": [
+        "assets/previews/ar-history/thumb-001.jpg",
+        "assets/previews/ar-history/thumb-002.jpg",
+        "assets/previews/ar-history/thumb-003.jpg",
+        "assets/previews/ar-history/thumb-004.jpg",
+        "assets/previews/ar-history/thumb-005.jpg",
+        "assets/previews/ar-history/thumb-006.jpg",
+        "assets/previews/ar-history/thumb-007.jpg",
+        "assets/previews/ar-history/thumb-008.jpg",
+        "assets/previews/ar-history/thumb-009.jpg",
+        "assets/previews/ar-history/thumb-010.jpg",
+        "assets/previews/ar-history/thumb-011.jpg",
+        "assets/previews/ar-history/thumb-012.jpg",
+        "assets/previews/ar-history/thumb-013.jpg",
+        "assets/previews/ar-history/thumb-014.jpg",
+        "assets/previews/ar-history/thumb-015.jpg",
+        "assets/previews/ar-history/thumb-016.jpg"
+      ]
+    },
+    {
+      "slug": "ai-whale",
+      "title": "智海鲸灵 - AI智能儿童科普导学精灵",
+      "pages": [
+        "assets/previews/ai-whale/page-001.jpg",
+        "assets/previews/ai-whale/page-002.jpg",
+        "assets/previews/ai-whale/page-003.jpg",
+        "assets/previews/ai-whale/page-004.jpg",
+        "assets/previews/ai-whale/page-005.jpg",
+        "assets/previews/ai-whale/page-006.jpg",
+        "assets/previews/ai-whale/page-007.jpg",
+        "assets/previews/ai-whale/page-008.jpg",
+        "assets/previews/ai-whale/page-009.jpg",
+        "assets/previews/ai-whale/page-010.jpg",
+        "assets/previews/ai-whale/page-011.jpg",
+        "assets/previews/ai-whale/page-012.jpg",
+        "assets/previews/ai-whale/page-013.jpg",
+        "assets/previews/ai-whale/page-014.jpg",
+        "assets/previews/ai-whale/page-015.jpg"
+      ],
+      "thumbnails": [
+        "assets/previews/ai-whale/thumb-001.jpg",
+        "assets/previews/ai-whale/thumb-002.jpg",
+        "assets/previews/ai-whale/thumb-003.jpg",
+        "assets/previews/ai-whale/thumb-004.jpg",
+        "assets/previews/ai-whale/thumb-005.jpg",
+        "assets/previews/ai-whale/thumb-006.jpg",
+        "assets/previews/ai-whale/thumb-007.jpg",
+        "assets/previews/ai-whale/thumb-008.jpg",
+        "assets/previews/ai-whale/thumb-009.jpg",
+        "assets/previews/ai-whale/thumb-010.jpg",
+        "assets/previews/ai-whale/thumb-011.jpg",
+        "assets/previews/ai-whale/thumb-012.jpg",
+        "assets/previews/ai-whale/thumb-013.jpg",
+        "assets/previews/ai-whale/thumb-014.jpg",
+        "assets/previews/ai-whale/thumb-015.jpg"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "intangible-heritage-game",
+      "src": "assets/videos/intangible-heritage-game.mp4"
+    },
+    {
+      "id": "jnu-ar-game-trailer",
+      "src": "assets/videos/jnu-ar-game-trailer.mp4"
+    },
+    {
+      "id": "jnu-ar-game-showcase",
+      "src": "assets/videos/jnu-ar-game-showcase.mp4"
+    }
+  ]
+}
